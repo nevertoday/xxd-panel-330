@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 330｜Private Keepsake: keeps the photo and leaves one small, soft personal mark of its subject, like something drawn by hand to keep a memory — very few soft primitive shapes, a key feature such as an outline, pose or object that may be partly missing, drawn with hesitant, slightly wobbly, not fully closed hand lines. Never centred like a logo: it sits off-centre, against an edge, cropped or slightly tilted in large empty space, like a corner of a journal. A few soft, time-worn colours such as mist blue, grey green and warm off-white in watercolour wash, gouache, coloured pencil and paper grain; tiny handwritten notes, initials or date fragments, wording and language not fixed in advance. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-330 or asks for a private keepsake mark, journal-corner doodle or soft personal emblem from a photo.",
-  "short_description": "私人珍藏：把照片收成手帐角落里一枚偏心、可裁切、手绘迟疑线条的柔软私人小印记",
+  "short_description": "纸心一撮风景·彩铅干擦·旧相片背面：把照片收成手帐角落里一枚偏心、可裁切、手绘迟疑线条的柔软私人小印记",
   "zh-CN": {
-    "name": "私人珍藏",
+    "name": "纸心一撮风景·彩铅干擦·旧相片背面",
+    "old_name": "私人珍藏",
+    "open": "风景海报大多会把画幅铺满，这款偏把山海缩成粗纸上的一小块，手写字也不排齐，就斜落在角落里。",
+    "points": [
+      {
+        "title": "把密林收成一枝叶",
+        "text": "绿树红叶那张，原照片被深绿的树冠塞满了。下半张把颜色聚在斜斜的一枝叶上，四周纸面就这么空着，埋在绿丛里的橙红才显了出来，左侧的日文也摆得开了。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "把潮湿的海浪画干了",
+        "text": "海面日落那张，海浪画成横扫的灰蓝长条笔触，颜料缝里还露着白点。换了干擦的材质以后，海面就像一张厚粗纸，摸着发糙，一点水汽都没有。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "把实景缩成一小块，用彩铅干擦出白点，再往角落里斜着添上细铅笔字就行。拍聚餐也能这么用：单画半杯汽水，在边角斜着写上日期，留念的调子就立住了。",
+    "trick_prompt": "粗糙米白手工纸底，大空白里小尺度画核心符号；轮廓微抖不闭合，彩铅干擦透纸纹；低饱和淡色，角落斜添细铅笔短句。",
+    "when": "有一处想单独留念的景物或物件的照片：林间的一簇红叶、海边的白灯塔，或者半杯咖啡。",
     "tagline": "保留原照片，在手帐角落留下一枚只属于某个人的私人小印记。",
     "look": "照片保持原样，设计部分像某个人为了记住一段关系、一种喜爱或一个瞬间而亲手留下的小符号：形体很少、很柔软，只保留一个最认得出的小特征，比如轮廓、姿态、动作或一件物件，可以被概括、夸张或缺掉一块。线条略带迟疑和轻微抖动，不完全闭合，看得出是一个人反复画过的。它不居中摆成标志，而是偏心、贴边、被裁切或稍稍倾斜，像手帐角落里的小图。颜色少、柔、有时间感，如雾蓝、灰绿、暖米白、柔棕、浅黄、低饱和粉，像水彩、水粉和彩铅被纸轻轻吸进去。文字只是极少的手写备注、缩写或日期片段，像旧照片背面的留言，内容和语种不预设。",
     "traits": [

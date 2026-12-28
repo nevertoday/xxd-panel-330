@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 330"
-  short_description: "私人珍藏：把照片收成手帐角落里一枚偏心、可裁切、手绘迟疑线条的柔软私人小印记"
+  short_description: "纸心一撮风景·彩铅干擦·旧相片背面：把照片收成手帐角落里一枚偏心、可裁切、手绘迟疑线条的柔软私人小印记"
   default_prompt: "Use $xxd-panel-330 to turn my photo into Private Keepsake artwork."
